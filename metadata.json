@@ -1,0 +1,6 @@
+{
+  "name": "CineMatch",
+  "description": "Movie Recommender System using Collaborative and Content-Based Filtering algorithms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
